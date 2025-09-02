@@ -1,0 +1,39 @@
+# --------------------
+# Node.js
+# --------------------
+node_modules/
+npm-debug.log
+yarn-error.log
+.env           # environment variables (API keys, secrets)
+
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+env/
+venv/
+*.env
+
+# --------------------
+# IDE / Editor
+# --------------------
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# --------------------
+# OS Generated
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Build / Distribution
+# --------------------
+dist/
+build/
+*.log
